@@ -1,0 +1,15 @@
+[submodule "project0-search"]
+	path = project0-search
+	url = git@github.com:shlok-mehndiratta/Google-Search-Clone.git
+[submodule "project1-wiki"]
+	path = project1-wiki
+	url = git@github.com:shlok-mehndiratta/wiki-encyclopedia.git
+[submodule "project2-commerce"]
+	path = project2-commerce
+	url = git@github.com:shlok-mehndiratta/Ecommerce-site.git
+[submodule "project3-mail"]
+	path = project3-mail
+	url = git@github.com:shlok-mehndiratta/mail-app.git
+[submodule "project4-network"]
+	path = project4-network
+	url = git@github.com:shlok-mehndiratta/network.git
