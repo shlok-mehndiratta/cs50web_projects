@@ -133,7 +133,7 @@ This project collection is provided as-is for educational and portfolio purposes
 ## 👨‍💻 Author
 
 **Shlok Mehndiratta**
-- 🎓 B.S. in Electronics & Communication Engineering, IISER Bhopal
+- 🎓 B.S. in Electrical Engineering and Computer Science (EECS), IISER Bhopal
 - 🔗 [GitHub](https://github.com/shlok-mehndiratta)
 - 💼 [LinkedIn](https://www.linkedin.com/in/shlok-mehndiratta)
 
